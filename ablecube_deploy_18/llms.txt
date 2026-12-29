@@ -1,0 +1,56 @@
+# AbleCube
+
+> AbleCube is a Filipino virtual assistant matching and placement agency based in Metro Manila, Philippines, connecting international businesses, entrepreneurs, and content creators with vetted Executive Assistants and Content VAs (social media managers, video editors) through careful screening and direct hiring. Keywords: hire a virtual assistant, Filipino virtual assistant agency, remote executive assistant, social media VA, offshore staffing Philippines.
+
+Tagline: Be ABLE to think outside the CUBE!
+Website: https://ablecube.co/
+Location: Metro Manila, Philippines (serving clients worldwide)
+Client inquiries: contact@ablecube.co
+VA applications: careers@ablecube.co
+Book a discovery call: https://calendar.app.google/TQsKKeYtQa5jMcKV7
+Last updated: 2026-12-16
+
+## Model
+- AbleCube is a matching and placement agency, not a payroll provider, employer of record, or traditional outsourcing markup company.
+- We screen candidates through 3 stages: (1) application review, (2), (3) role-specific skills assessment, (4) identity and reference verification, and (5) talent matching and placement.
+- Clients interview shortlisted finalists, choose their VA, and work directly together.
+- AbleCube does not employ remote professionals, run payroll, process ongoing salaries, take a percentage of ongoing VA wages, or manage daily operations.
+
+## Pricing
+- Flat one-time placement fee: the placement fee per placement.
+- Payment: Client pays the full one-time placement fee at least two days before the remote professional's start date. No work begins before payment.
+- Ongoing VA pay is agreed and paid directly between client and VA with zero recurring cut to AbleCube.
+
+## Probation and Replacement Policy
+- Every placement has a 2-week probation from the remote professional's first working day.
+- During probation, the client may request one replacement at no extra fee.
+- The replacement is for the same role, hours, and agreed pay.
+- After 2 weeks, the placement is final. No replacements are available.
+- Only one replacement per placement. A second replacement is not available.
+- No replacement if the client changes the job, cuts pay, or ends the role for budget or business reasons.
+
+## Specialties
+- Executive VA: Calendar management, inbox organization, appointment setting, outreach and follow-ups, CRM management, and administrative support.
+- Content VA: Short-form video editing (Reels, TikToks, Shorts), social media management, content scheduling, graphics/thumbnails, and content research.
+
+## Core Pages
+- [Home](https://ablecube.co/): Agency overview, industries served, specialties, pricing summary, client reviews, and founders.
+- [Hire a VA](https://ablecube.co/hire-a-virtual-assistant/): Remote VA matching and direct placement service overview.
+- [Executive VA](https://ablecube.co/executive-virtual-assistant/): Hire a Filipino Executive Assistant for calendar, inbox, CRM, outreach, and admin support.
+- [Content VA](https://ablecube.co/content-virtual-assistant/): Social media and Content VA placement for short-form video, scheduling, and graphics.
+- [How It Works](https://ablecube.co/how-it-works/): 3-step placement process, 3-stage candidate screening, fee, and probation details.
+- [About](https://ablecube.co/about/): Story, direct-placement model, Metro Manila base, and founders (Steven Torres and Charissa Remarca).
+- [FAQ](https://ablecube.co/faq/): Frequently asked questions and full policies.
+- [Careers](https://ablecube.co/careers/): Remote virtual assistant jobs in the Philippines (Executive VA and Content VA), plus a VA referral form: https://forms.gle/DGyadK1NWJLrijgH9
+- [Contact](https://ablecube.co/contact/): Discovery call booking, contact form, email addresses, and social profiles.
+
+## Guides
+- [Hire a Filipino Executive Assistant Guide](https://ablecube.co/hire-filipino-executive-assistant/): Tasks to delegate, time-zone overlap, and interview checklist.
+- [Social Media VA Philippines Guide](https://ablecube.co/social-media-va-philippines/): Weekly Reels, TikTok, and Shorts workflow and onboarding tips.
+
+## Legal
+- [Terms of Service](https://ablecube.co/terms/): Matching-only scope, the placement fee terms, and 2-week probation and replacement policy.
+- [Privacy Policy](https://ablecube.co/privacy/): Data handling for contact forms, Google Forms, Google Calendar, YouTube, and browser storage.
+- Careers: Automation Virtual Assistant roles (Zapier, Make, n8n, CRM workflows): apply via the contact page.
+
+- [Automation VA](https://ablecube.co/automation-virtual-assistant/): Zapier, Make and n8n workflows, CRM and lead routing.

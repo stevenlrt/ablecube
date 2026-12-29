@@ -1,0 +1,72 @@
+# AbleCube crawler policy
+# Search and answer-engine crawlers: allowed. Model-training crawlers: disallowed.
+# If Cloudflare "Manage your robots.txt" or AI Crawl Control is on, it prepends its own
+# rules. Turn it off in the Cloudflare dashboard so this file is served as written.
+
+User-agent: *
+Allow: /
+
+# Search engines (Google Search, AI Overviews, and AI Mode use Googlebot; Bing feeds Copilot and ChatGPT search)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# AI search and user-triggered assistants: allowed
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI model-training crawlers: disallowed (does not affect search ranking)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+Sitemap: https://ablecube.co/sitemap.xml
