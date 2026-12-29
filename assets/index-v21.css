@@ -2572,3 +2572,44 @@ body main>section.cta.cta:not(.bh):not(.hc):nth-of-type(n){background:#1d4ed8!im
 .ac-shot{display:block;width:100%;max-width:24rem;height:auto;aspect-ratio:1;object-fit:contain;margin:0 auto;border-radius:.75rem}
 @media(min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 nav[aria-label="Breadcrumb"]{margin-bottom:1rem}
+
+body main>section.bh,body main>section.hc{min-height:34rem;padding-top:4.5rem!important;padding-bottom:4.5rem!important}
+@media(min-width:768px){body main>section.bh{min-height:40rem}body main>section.hc{min-height:32rem}}
+.bh h1{max-width:9ch;margin-left:auto;margin-right:auto;font-size:2.5rem!important}
+main>section.cta h2{max-width:14ch;margin-left:auto;margin-right:auto;font-size:2rem;line-height:1.2}
+@media(min-width:768px){.bh h1{margin-left:0;font-size:3.5rem!important}main>section.cta h2{font-size:2.75rem}}
+body main>section.cta{padding-top:4rem;padding-bottom:4rem}
+
+.ac-team{display:grid;gap:2rem;align-items:center}
+.ac-team .ac-founders{min-width:0}.ac-team .ac-vid{width:100%;min-width:0}
+@media(min-width:1024px){.ac-team{grid-template-columns:1fr 1fr}}
+body main a.ac-btn-primary,body main a.ac-btn-ghost{background:#2857c0!important;color:#fff!important;border-color:#2857c0!important}
+body main a.ac-btn-primary *,body main a.ac-btn-ghost *{background:none!important;color:#fff!important}
+body main>section.bh a.bh-btn,body main>section.hc a[class*="ac-btn"],body main>section.cta a[class*="ac-btn"]{background:#fff!important;color:#10275c!important;border-color:#fff!important}
+body main>section.hc a[class*="ac-btn"] *,body main>section.cta a[class*="ac-btn"] *{color:#10275c!important}
+#acb>button{display:flex;align-items:center;gap:.5rem;margin-left:auto}
+
+.ac-team{grid-template-columns:1fr!important}
+.ac-team .ac-vid{max-width:48rem;margin:0 auto}
+body main a[class*="ac-btn"] svg{margin-right:.4rem}
+
+/* buttons: primary = solid, secondary = outline */
+body main a.ac-btn-ghost{background:#fff!important;color:#2857c0!important;border:2px solid #2857c0!important}
+body main a.ac-btn-ghost *{color:#2857c0!important}
+body main>section.bh a.bh-btn.alt,body main>section.hc a.ac-btn-ghost,body main>section.cta a.ac-btn-ghost{background:transparent!important;color:#fff!important;border:2px solid #fff!important}
+body main>section.hc a.ac-btn-ghost *,body main>section.cta a.ac-btn-ghost *{background:none!important;color:#fff!important}
+
+@media(max-width:640px){
+input,select,textarea,#acp input{font-size:16px!important}
+body main a[class*="ac-btn"],body main a.bh-btn,body main button[type=submit]{display:flex;align-items:center;justify-content:center;width:100%;max-width:22rem;min-height:48px;margin-left:auto;margin-right:auto}
+body main>section.bh,body main>section.hc{min-height:28rem;padding-top:3rem!important;padding-bottom:3rem!important}
+body main>section.cta{padding-top:3rem;padding-bottom:3rem}
+footer a{display:inline-block;padding:.35rem 0}
+footer{padding-bottom:4.5rem}
+#acb{right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px))}
+#acb>button{padding:.65rem .9rem}
+}
+.ac-steps>li.ac-card:has(>span[aria-hidden]){display:grid;grid-template-columns:auto 1fr;column-gap:.875rem;align-content:start;text-align:left}
+.ac-steps>li.ac-card>span[aria-hidden]{grid-column:1;grid-row:1/span 2;align-self:start;margin:0}
+.ac-steps>li.ac-card>span[aria-hidden]~h3{grid-column:2;margin:0;text-align:left}
+.ac-steps>li.ac-card>span[aria-hidden]~p{grid-column:2;text-align:left}
